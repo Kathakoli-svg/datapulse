@@ -6,7 +6,6 @@ from fastapi.responses import FileResponse
 import psycopg2
 import os
 
-print("DB URL:", os.environ.get("DATABASE_URL", "NOT FOUND"))
 
 app = FastAPI(title="DataPulse - Employee Analytics")
 
