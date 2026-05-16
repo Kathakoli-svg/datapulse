@@ -2,6 +2,8 @@
 Run this ONCE to create the table and insert sample data.
 Usage: python seed.py
 """
+from dotenv import load_dotenv
+load_dotenv()
 import psycopg2, os, random
 from datetime import date, timedelta
 
